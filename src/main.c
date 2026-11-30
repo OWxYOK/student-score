@@ -25,6 +25,7 @@ int main(void)
     printf("average score : %.2f\n", stats_average(list, count));
     printf("max     : %.1f\n", stats_max(list, count));
     printf("min     : %.1f\n", stats_min(list, count));
+    printf("pass(>=60): %d\n", stats_pass_count(list, count, 60.0));
 
     return 0;
 }

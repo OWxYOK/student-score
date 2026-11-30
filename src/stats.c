@@ -36,3 +36,16 @@ double stats_min(const Student *list, int count)
     }
     return worst;
 }
+
+int stats_pass_count(const Student *list, int count, double pass_line)
+{
+    int i;
+    int passed = 0;
+
+    for (i = 0; i < count; i++) {
+        if (list[i].score >= pass_line) {
+            passed++;
+        }
+    }
+    return passed;
+}
