@@ -14,7 +14,7 @@ int main(void)
     student_init(&list[count++], 1004, "David",  66.0);
     student_init(&list[count++], 1005, "Eva",    88.0);
 
-    printf("ID     NAME               SCORE (from master)\n");
+    printf("ID     NAME               SCORE (merged)\n");
     printf("---------------------------------\n");
     for (i = 0; i < count; i++) {
         student_print(&list[i]);
