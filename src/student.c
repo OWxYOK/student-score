@@ -5,7 +5,7 @@
 void student_init(Student *s, int id, const char *name, double score)
 {
     s->id = id;
-    strncpy(s->name, name, MAX_NAME_LEN - 1);
+    snprintf(s->name, MAX_NAME_LEN, "%s", name);
     s->name[MAX_NAME_LEN - 1] = '\0';
     s->score = score;
 }
