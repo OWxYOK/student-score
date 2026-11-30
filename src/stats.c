@@ -49,3 +49,16 @@ int stats_pass_count(const Student *list, int count, double pass_line)
     }
     return passed;
 }
+
+int stats_excellent_count(const Student *list, int count, double line)
+{
+    int i;
+    int n = 0;
+
+    for (i = 0; i < count; i++) {
+        if (list[i].score >= line) {
+            n++;
+        }
+    }
+    return n;
+}

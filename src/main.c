@@ -24,6 +24,7 @@ int main(void)
     printf("average : %.2f\n", stats_average(list, count));
     printf("max     : %.1f\n", stats_max(list, count));
     printf("min     : %.1f\n", stats_min(list, count));
+    printf("excellent(>=90): %d\n", stats_excellent_count(list, count, 90.0));
 
     return 0;
 }
