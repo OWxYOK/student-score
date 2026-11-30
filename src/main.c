@@ -22,7 +22,7 @@ int main(void)
     }
     printf("---------------------------------\n");
     printf("count   : %d\n", count);
-    printf("average : %.2f\n", stats_average(list, count));
+    printf("average score : %.2f\n", stats_average(list, count));
     printf("max     : %.1f\n", stats_max(list, count));
     printf("min     : %.1f\n", stats_min(list, count));
 
